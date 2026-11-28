@@ -1,0 +1,6 @@
+{
+  "name": "識物之聲 SightVoice",
+  "description": "即時辨識圖片內容並以自然語音說出物品名稱與細節的視覺識別應用。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
